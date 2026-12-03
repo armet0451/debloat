@@ -1,0 +1,13 @@
+{
+  "itemGroup.debloat": "Example Mod Tab",
+  "block.debloat.example_block": "Example Block",
+  "item.debloat.example_item": "Example Item",
+
+  "debloat.configuration.title": "Debloat Configs",
+  "debloat.configuration.section.debloat.common.toml": "Debloat Configs",
+  "debloat.configuration.section.debloat.common.toml.title": "Debloat Configs",
+  "debloat.configuration.items": "Item List",
+  "debloat.configuration.logDirtBlock": "Log Dirt Block",
+  "debloat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "debloat.configuration.magicNumber": "Magic Number"
+}
