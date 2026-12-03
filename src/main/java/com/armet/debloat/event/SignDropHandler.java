@@ -1,5 +1,6 @@
 package com.armet.debloat.event;
 
+import com.armet.debloat.Config;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.item.ItemEntity;
@@ -17,6 +18,8 @@ public class SignDropHandler {
         if (!(event.getEntity() instanceof ItemEntity itemEntity)) {
             return;
         }
+
+        if (!Config.MERGE_SIGNS.getAsBoolean()) {return;}
 
         ItemStack stack = itemEntity.getItem();
         Item item = stack.getItem();

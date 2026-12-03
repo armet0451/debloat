@@ -1,5 +1,6 @@
 package com.armet.debloat.mixin;
 
+import com.armet.debloat.Config;
 import com.armet.debloat.SmartSignPlacer;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.BlockItem;
@@ -19,6 +20,8 @@ public class SignItemMixin {
 
     @Inject(method = "useOn", at = @At("HEAD"), cancellable = true)
     private void smartSignPlacement(UseOnContext context, CallbackInfoReturnable<InteractionResult> cir) {
+        if (!Config.MERGE_SIGNS.getAsBoolean()) { return; }
+
         BlockItem self = (BlockItem)(Object)this;
         if (!(self instanceof SignItem signItem)) {return;}
         if (self instanceof HangingSignItem){return;}

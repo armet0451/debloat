@@ -1,5 +1,6 @@
 package com.armet.debloat.event;
 
+import com.armet.debloat.Config;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.HangingSignItem;
 import net.minecraft.world.item.ItemStack;
@@ -17,17 +18,16 @@ import java.util.Map;
 public class RecipeHandler {
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {
+        if (!Config.MERGE_SIGNS.getAsBoolean()) {return;}
+
         RecipeManager manager = event.getServer().getRecipeManager();
 
-        List<RecipeHolder<?>> recipes =
-                new ArrayList<>(manager.getRecipes());
+        List<RecipeHolder<?>> recipes = new ArrayList<>(manager.getRecipes());
 
         recipes.removeIf(holder -> {
-            ItemStack result = holder.value()
-                    .getResultItem(event.getServer().registryAccess());
+            ItemStack result = holder.value().getResultItem(event.getServer().registryAccess());
 
-            return !result.isEmpty()
-                    && result.getItem() instanceof HangingSignItem;
+            return !result.isEmpty() && (result.getItem() instanceof HangingSignItem || HiddenItemRules.isHidden(result.getItem()));
         });
 
         manager.replaceRecipes(recipes);

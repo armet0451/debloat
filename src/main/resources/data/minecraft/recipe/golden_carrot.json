@@ -1,3 +1,18 @@
 {
-  "type": "minecraft:crafting_shaped"
+  "neoforge:conditions": [{"type": "debloat:entity_tag_empty", "key": "remove_nuggets"}],
+
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:golden_carrot"
+  }
 }

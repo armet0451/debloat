@@ -1,4 +1,6 @@
 {
+  "neoforge:conditions": [{"type": "debloat:entity_tag_empty", "key": "remove_nuggets"}],
+
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
