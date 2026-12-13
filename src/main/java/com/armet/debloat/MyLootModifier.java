@@ -56,7 +56,7 @@ public class MyLootModifier extends LootModifier {
             ItemStack item = generatedLoot.get(i);
 
             if (Config.MERGE_MEAT_TYPES.getAsBoolean()) {
-                if (item.is(Items.MUTTON) || item.is(Items.BEEF)) {
+                if (item.is(Items.MUTTON) || item.is(Items.BEEF)) {2
                     generatedLoot.set(i, new ItemStack(Items.PORKCHOP, item.getCount()));
                 }
                 if (item.is(Items.RABBIT) || item.is(Items.CHICKEN)) {

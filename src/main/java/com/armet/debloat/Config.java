@@ -23,18 +23,23 @@ public class Config {
 
     public static final ModConfigSpec.BooleanValue MERGE_SIGNS = BUILDER
             .comment("Whether to combine signs and hanging signs into 1 item")
+            .translation("debloat.configuration.merge_signs")
             .define("mergeSigns", true);
 
     public static final ModConfigSpec.BooleanValue MERGE_MEAT_TYPES = BUILDER
             .comment("Whether to combine red and white meat types")
+            .translation("debloat.configuration.merge_meat_types")
             .define("mergeMeatTypes", true);
+
 
     public static final ModConfigSpec.BooleanValue REMOVE_NUGGETS = BUILDER
             .comment("Whether to remove nuggets")
+            .translation("debloat.configuration.remove_nuggets")
             .define("removeNuggets", true);
 
     public static final ModConfigSpec.BooleanValue SILK_TOUCH_STONE_VARIANTS = BUILDER
             .comment("Whether andesite, granite, and diorite drop cobblestone by default")
+            .translation("debloat.configuration.silk_touch_stone_variants")
             .define("silkTouchStoneVariants", true);
 
     static final ModConfigSpec SPEC = BUILDER.build();

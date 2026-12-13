@@ -1,13 +1,9 @@
 {
-  "itemGroup.debloat": "Example Mod Tab",
-  "block.debloat.example_block": "Example Block",
-  "item.debloat.example_item": "Example Item",
 
   "debloat.configuration.title": "Debloat Configs",
-  "debloat.configuration.section.debloat.common.toml": "Debloat Configs",
-  "debloat.configuration.section.debloat.common.toml.title": "Debloat Configs",
-  "debloat.configuration.items": "Item List",
-  "debloat.configuration.logDirtBlock": "Log Dirt Block",
-  "debloat.configuration.magicNumberIntroduction": "Magic Number Text",
-  "debloat.configuration.magicNumber": "Magic Number"
+
+  "debloat.configuration.merge_meat_types": "Merge meat types",
+  "debloat.configuration.silk_touch_stone_variants": "Silk touch stone variants",
+  "debloat.configuration.merge_signs": "Merge signs",
+  "debloat.configuration.remove_nuggets": "Remove nuggets"
 }
